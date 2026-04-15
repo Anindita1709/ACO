@@ -1,0 +1,24 @@
+==========================================================
+             DLWP IMPROVEMENT PERCENTAGE                  
+==========================================================
+Timestamp:        20260415_123023
+Trace Execution:  dpc3_traces/619.lbm_s-2676B.champsimtrace.xz
+Total Cycles:     50000000
+----------------------------------------------------------
+BASELINE METRICS:
+  IPC:            0.343752
+  LLC Miss Lat:   679.462 cycles
+  DRAM Speed:     3200 MT/s
+----------------------------------------------------------
+DLWP/LWPG METRICS:
+  IPC:            0.39919
+  LLC Miss Lat:   528.382 cycles
+  DRAM Speed:     3200 MT/s
+----------------------------------------------------------
+LWP PREDICTOR STATS:
+  Total Predictions:     1747279
+  Proactive Writebacks:  1662387 (DRAM Writes)
+  False Positives:       78462 (Wrong Final Writes)
+----------------------------------------------------------
+Net IPC Improvement:  +16.12732 %
+==========================================================
